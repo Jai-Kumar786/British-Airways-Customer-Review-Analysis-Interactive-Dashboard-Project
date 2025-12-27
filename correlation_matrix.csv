@@ -1,0 +1,8 @@
+,rating,seat_comfort,cabin_staff_service,food_beverages,ground_service,value_for_money,entertainment
+rating,1.0,-0.0,0.0,-0.03,0.05,0.01,-0.0
+seat_comfort,-0.0,1.0,0.59,0.61,0.52,0.69,0.61
+cabin_staff_service,0.0,0.59,1.0,0.72,0.48,0.66,0.5
+food_beverages,-0.03,0.61,0.72,1.0,0.48,0.72,0.6
+ground_service,0.05,0.52,0.48,0.48,1.0,0.62,0.44
+value_for_money,0.01,0.69,0.66,0.72,0.62,1.0,0.58
+entertainment,-0.0,0.61,0.5,0.6,0.44,0.58,1.0
